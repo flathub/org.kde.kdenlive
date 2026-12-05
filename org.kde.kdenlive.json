@@ -708,7 +708,9 @@
                 "-DUSE_VST2=OFF",
                 "-DUSE_LV2=OFF",
                 "-DMOD_RNNOISE=OFF",
-                "-DCMAKE_PREFIX_PATH=/app"
+                "-DCMAKE_PREFIX_PATH=/app",
+                "-DCMAKE_INCLUDE_PATH=/app/include"
+
             ],
             "sources": [
                 {
@@ -756,7 +758,9 @@
             "builddir": true,
             "config-opts": [
                 "-DCMAKE_BUILD_TYPE=Release",
-                "-DFETCH_OTIO=OFF"
+                "-DFETCH_OTIO=OFF",
+                "-DCMAKE_PREFIX_PATH=/app",
+                "-DCMAKE_INCLUDE_PATH=/app/include"
             ],
             "post-install": [
                 "cp /app/share/icons/hicolor/scalable/mimetypes/{,$FLATPAK_ID.}application-x-kdenlive.svgz",
