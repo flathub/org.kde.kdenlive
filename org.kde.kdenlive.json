@@ -287,8 +287,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/dyne/frei0r/archive/v3.7.1.tar.gz",
-                    "sha256": "5543917de48d2e8cc2fa02794240a3613447d00458bc2cf606aef20f4b8da515",
+                    "url": "https://github.com/dyne/frei0r/archive/v3.8.0.tar.gz",
+                    "sha256": "e5b76f9ebe9b087117edcc51583920277f6b9676563838a215a5b8ae82d1d8b0",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10670,
@@ -483,8 +483,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/oneapi-src/oneVPL-intel-gpu/archive/intel-onevpl-26.4.3.tar.gz",
-                    "sha256": "7f791492a8ee789240f6ce0021a8c464d348d28437905d8178c50ecc5fb89578",
+                    "url": "https://github.com/oneapi-src/oneVPL-intel-gpu/archive/intel-onevpl-26.4.4.tar.gz",
+                    "sha256": "a11cc8e32b5b708fe5bc9e2152526c79a143cb3906c7a81601eb713879c81d49",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 368736,
@@ -710,7 +710,6 @@
                 "-DMOD_RNNOISE=OFF",
                 "-DCMAKE_PREFIX_PATH=/app",
                 "-DCMAKE_INCLUDE_PATH=/app/include"
-
             ],
             "sources": [
                 {
