@@ -715,7 +715,11 @@
                 {
                     "type": "git",
                     "url": "https://github.com/mltframework/mlt.git",
-                    "commit": "0cdaa1ddeb9235c0655e24853cd211794dfe95b8"
+                    "commit": "c2eb23979eacbfaf5b06ba997f6e71651ed2ea60"
+                },
+                {
+                    "type": "patch",
+                    "path": "mlt-cjson.diff"
                 }
             ]
         },
