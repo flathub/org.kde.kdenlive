@@ -287,8 +287,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/dyne/frei0r/archive/v3.9.0.tar.gz",
-                    "sha256": "55255455fdb9d1c5431f93a1da02ab598bc9805dcdda2b0bc716d02dfe950e9e",
+                    "url": "https://github.com/dyne/frei0r/archive/v3.9.1.tar.gz",
+                    "sha256": "8bc246393b7b59136bc92abf9ead368ee0a964369ef88d99bb95cddfab07ffd1",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10670,
@@ -597,8 +597,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://mediaarea.net/download/source/libzen/0.4.41/libzen_0.4.41.tar.xz",
-                    "sha256": "933bad3b7ecd29dc6bdc88a83645c83dfd098c15b0b90d6177a37fa1536704e8",
+                    "url": "https://mediaarea.net/download/source/libzen/0.4.42/libzen_0.4.42.tar.xz",
+                    "sha256": "48b8545178b48e92de7e7595b2f1cd517f0ffd41ecf8549ae8ca280b3130d552",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1810,
