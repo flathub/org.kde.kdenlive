@@ -287,8 +287,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/dyne/frei0r/archive/v3.9.0.tar.gz",
-                    "sha256": "55255455fdb9d1c5431f93a1da02ab598bc9805dcdda2b0bc716d02dfe950e9e",
+                    "url": "https://github.com/dyne/frei0r/archive/v3.9.2.tar.gz",
+                    "sha256": "92291e7b2147a0208cf72a4b9c8a82b23a29b4c86b3ea39a57832195c5dc3cca",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10670,
@@ -436,8 +436,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2026.05.29.tar.gz",
-                    "sha256": "d9e6c48357de5002da11ce45de600e0c3ffe6ab4f628a3b9fe2b38603161658a",
+                    "url": "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2026.12.21.tar.gz",
+                    "sha256": "b9772a73e67dec655af06ba7f19c6b34f6f6b67f379728b5a44cf07e39eb2184",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 223257,
@@ -483,8 +483,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/oneapi-src/oneVPL-intel-gpu/archive/intel-onevpl-26.4.4.tar.gz",
-                    "sha256": "a11cc8e32b5b708fe5bc9e2152526c79a143cb3906c7a81601eb713879c81d49",
+                    "url": "https://github.com/oneapi-src/oneVPL-intel-gpu/archive/intel-onevpl-26.4.5.tar.gz",
+                    "sha256": "79360ee8875ec1045450ec2ed9c620bba6bf97abde62b1271768927974987089",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 368736,
@@ -597,8 +597,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://mediaarea.net/download/source/libzen/0.4.41/libzen_0.4.41.tar.xz",
-                    "sha256": "933bad3b7ecd29dc6bdc88a83645c83dfd098c15b0b90d6177a37fa1536704e8",
+                    "url": "https://mediaarea.net/download/source/libzen/0.4.42/libzen_0.4.42.tar.xz",
+                    "sha256": "48b8545178b48e92de7e7595b2f1cd517f0ffd41ecf8549ae8ca280b3130d552",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1810,
